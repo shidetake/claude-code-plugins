@@ -1,0 +1,12 @@
+{
+  "name": "shidetake-plugins",
+  "owner": {
+    "name": "shidetake"
+  },
+  "metadata": {
+    "description": "Custom Claude Code plugins by shidetake",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": []
+}
